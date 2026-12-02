@@ -34,11 +34,11 @@
 
 ### 📃 Recent Blog
 <!-- BLOG-POST-LIST:START -->
-- [原来职场并不是我想的那样](https://imqi1.com/content/note/1024)
 - [本站 CMS 已开源，欢迎体验](https://imqi1.com/content/note/1023)
 - [介绍下本站特色功能及一些杂谈](https://imqi1.com/content/note/1020)
 - [蜘蛛侠4，咋说呢，还是挺烂的](https://imqi1.com/content/note/1019)
 - [找个工作好难啊](https://imqi1.com/content/note/1018)
+- [跟风做了一系列地图界面](https://imqi1.com/content/note/1016)
 <!-- BLOG-POST-LIST:END -->
 </td></tr>
 
